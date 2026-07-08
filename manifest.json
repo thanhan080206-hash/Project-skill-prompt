@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "PromptVault Local",
+  "version": "1.0.0",
+  "description": "A local-only prompt expander for very long AI prompts.",
+  "minimum_chrome_version": "114",
+  "permissions": ["storage"],
+  "action": {
+    "default_title": "PromptVault Local",
+    "default_popup": "popup.html"
+  },
+  "options_page": "options.html",
+  "background": {
+    "service_worker": "service_worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "run_at": "document_idle",
+      "all_frames": true
+    }
+  ]
+}
