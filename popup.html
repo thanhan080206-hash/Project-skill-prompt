@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PromptVault Local</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body class="popup-body">
+    <main class="popup-shell">
+      <header class="popup-header">
+        <div>
+          <h1>PromptVault Local</h1>
+          <p id="popupCount">Loading snippets...</p>
+        </div>
+        <button class="icon-button" id="managerButton" title="Open manager" aria-label="Open manager">...</button>
+      </header>
+
+      <label class="sr-only" for="popupSearch">Search snippets</label>
+      <input id="popupSearch" class="search-input" type="search" placeholder="Search title, /trigger, tag, or body">
+
+      <div id="categoryChips" class="chip-row" aria-label="Category filters"></div>
+
+      <section class="popup-tag-section" aria-label="Tag filters">
+        <div class="popup-filter-heading">
+          <span>Tags</span>
+          <button id="clearTagButton" class="clear-chip hidden" type="button">Clear</button>
+        </div>
+        <div id="tagChips" class="chip-row tag-row"></div>
+      </section>
+
+      <div class="popup-sort-row">
+        <label for="popupSort">Sort</label>
+        <select id="popupSort">
+          <option value="updated">Recently updated</option>
+          <option value="title">Title A-Z</option>
+          <option value="category">Category</option>
+        </select>
+      </div>
+
+      <div id="popupStatus" class="status-line" role="status"></div>
+      <div id="popupList" class="snippet-list compact"></div>
+    </main>
+
+    <script src="db.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

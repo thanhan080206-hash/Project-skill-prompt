@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PromptVault Local Manager</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="manager-shell">
+      <header class="manager-header">
+        <div>
+          <h1>PromptVault Local</h1>
+          <p>Long prompt expansion, stored only on this browser.</p>
+        </div>
+        <div class="header-actions">
+          <button id="newButton" type="button">New</button>
+          <button id="exportButton" type="button">Export JSON</button>
+          <label class="file-button" for="importFile">Import JSON</label>
+          <input id="importFile" class="sr-only" type="file" accept="application/json,.json">
+        </div>
+      </header>
+
+      <section class="manager-grid">
+        <aside class="library-pane" aria-label="Snippet library">
+          <div class="filter-stack">
+            <label for="searchInput">Search</label>
+            <input id="searchInput" class="search-input" type="search" placeholder="Search title, /trigger, tag, or body">
+
+            <label for="categoryFilter">Category</label>
+            <select id="categoryFilter"></select>
+
+            <label for="tagFilter">Tag</label>
+            <select id="tagFilter"></select>
+          </div>
+
+          <div id="libraryStatus" class="status-line" role="status"></div>
+          <div id="snippetList" class="snippet-list"></div>
+        </aside>
+
+        <section class="editor-pane" aria-label="Snippet editor">
+          <form id="snippetForm">
+            <input id="snippetId" type="hidden">
+
+            <div class="form-row two-column">
+              <label>
+                <span>Title</span>
+                <input id="titleInput" type="text" autocomplete="off" required>
+              </label>
+              <label>
+                <span>Trigger</span>
+                <input id="triggerInput" type="text" autocomplete="off" placeholder="/aw" required>
+              </label>
+            </div>
+
+            <div class="form-row two-column">
+              <label>
+                <span>Category</span>
+                <input id="categoryInput" type="text" autocomplete="off" placeholder="Academic">
+              </label>
+              <label>
+                <span>Tags</span>
+                <input id="tagsInput" type="text" autocomplete="off" placeholder="rewrite, clarity, evidence">
+              </label>
+            </div>
+
+            <label class="body-label" for="bodyInput">
+              <span>Prompt body</span>
+              <span id="bodyCount">0 characters</span>
+            </label>
+            <textarea id="bodyInput" spellcheck="true" required></textarea>
+
+            <div id="formStatus" class="status-line" role="status"></div>
+
+            <div class="form-actions">
+              <button id="saveButton" type="submit">Save snippet</button>
+              <button id="copyButton" type="button">Copy body</button>
+              <button id="deleteButton" class="danger-button" type="button">Delete</button>
+            </div>
+          </form>
+        </section>
+      </section>
+    </main>
+
+    <script src="db.js"></script>
+    <script src="options.js"></script>
+  </body>
+</html>

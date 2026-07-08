@@ -1,0 +1,83 @@
+{
+  "app": "PromptVault Local",
+  "version": 1,
+  "snippets": [
+    {
+      "id": "default-aw",
+      "title": "Academic Writing Rewrite",
+      "trigger": "/aw",
+      "category": "Academic",
+      "tags": ["writing", "rewrite", "clarity"],
+      "body": "Rewrite the following passage for academic clarity while preserving the author's meaning, claims, evidence, and nuance.\n\nRequirements:\n1. Improve structure, precision, flow, and transitions.\n2. Keep the tone formal but readable.\n3. Do not add unsupported claims.\n4. Preserve technical terminology unless a clearer equivalent is appropriate.\n5. Flag any sentence where the original meaning is ambiguous.\n6. Return two sections: Revised Passage and Notes on Changes.\n\nText to rewrite:\n[PASTE TEXT HERE]",
+      "createdAt": "2026-07-07T00:00:00.000Z",
+      "updatedAt": "2026-07-07T00:00:00.000Z",
+      "version": 1
+    },
+    {
+      "id": "default-rb",
+      "title": "Rubric Breakdown",
+      "trigger": "/rb",
+      "category": "Academic",
+      "tags": ["rubric", "grading", "planning"],
+      "body": "Analyze the rubric below and turn it into a practical work plan.\n\nOutput format:\n1. Criteria Map: list each rubric criterion, its implied expectations, and what evidence would satisfy it.\n2. Priority Ranking: identify the highest-impact criteria and explain why they matter.\n3. Deliverable Checklist: convert the rubric into concrete tasks.\n4. Common Failure Modes: identify ways a submission could lose marks.\n5. Questions to Clarify: list any ambiguous rubric language.\n\nRubric:\n[PASTE RUBRIC HERE]",
+      "createdAt": "2026-07-07T00:00:00.000Z",
+      "updatedAt": "2026-07-07T00:00:00.000Z",
+      "version": 1
+    },
+    {
+      "id": "default-paper",
+      "title": "Paper Value Extraction Table",
+      "trigger": "/paper",
+      "category": "Research",
+      "tags": ["paper", "literature", "table"],
+      "body": "Extract the practical value of the academic paper below into a structured table.\n\nCreate a table with these columns:\n- Research question\n- Theory or framework\n- Method and sample\n- Key findings\n- Practical implication\n- Limitation\n- How I can use this in my project\n- Direct quote or passage to revisit\n\nThen add a short synthesis explaining the paper's most useful contribution and how it compares with related work.\n\nPaper text or notes:\n[PASTE PAPER TEXT OR NOTES HERE]",
+      "createdAt": "2026-07-07T00:00:00.000Z",
+      "updatedAt": "2026-07-07T00:00:00.000Z",
+      "version": 1
+    },
+    {
+      "id": "default-scor",
+      "title": "SCOR Supply Chain Analysis",
+      "trigger": "/scor",
+      "category": "Logistics",
+      "tags": ["supply chain", "SCOR", "operations"],
+      "body": "Analyze the following company or supply chain scenario using the SCOR model: Plan, Source, Make, Deliver, Return, and Enable.\n\nFor each SCOR area, provide:\n1. Current-state observations\n2. Process bottlenecks or risks\n3. Relevant metrics or KPIs\n4. Root-cause hypotheses\n5. Recommended improvements\n6. Implementation difficulty and expected impact\n\nEnd with a prioritized action roadmap and note any assumptions that require validation.\n\nScenario:\n[PASTE SCENARIO HERE]",
+      "createdAt": "2026-07-07T00:00:00.000Z",
+      "updatedAt": "2026-07-07T00:00:00.000Z",
+      "version": 1
+    },
+    {
+      "id": "default-case",
+      "title": "Case Competition Judge Critique",
+      "trigger": "/case",
+      "category": "Case Competition",
+      "tags": ["case", "judge", "strategy"],
+      "body": "Act as a demanding case competition judge. Critique the solution below as if preparing finalist feedback.\n\nAssess:\n1. Problem framing and strategic logic\n2. Quality of evidence and assumptions\n3. Financial or operational feasibility\n4. Implementation plan and sequencing\n5. Risk analysis and mitigations\n6. Slide narrative and executive communication\n7. Likely judge questions\n\nReturn:\n- Top 5 strengths\n- Top 5 weaknesses\n- Questions judges would ask\n- Specific revisions that would improve the recommendation\n- A sharper 60-second executive pitch\n\nCase solution:\n[PASTE SOLUTION HERE]",
+      "createdAt": "2026-07-07T00:00:00.000Z",
+      "updatedAt": "2026-07-07T00:00:00.000Z",
+      "version": 1
+    },
+    {
+      "id": "default-source",
+      "title": "Source Credibility Evaluation",
+      "trigger": "/source",
+      "category": "Research",
+      "tags": ["sources", "credibility", "evidence"],
+      "body": "Evaluate the credibility and usefulness of the source below for an academic or business analysis.\n\nUse these criteria:\n1. Author or institution authority\n2. Publication venue and editorial standards\n3. Evidence quality and transparency\n4. Date, relevance, and context\n5. Bias, incentives, or conflicts of interest\n6. Corroboration needed\n7. Best use in an argument\n\nReturn a credibility rating from 1 to 5, a short justification, and a recommendation for how to cite or use the source responsibly.\n\nSource:\n[PASTE SOURCE OR LINK NOTES HERE]",
+      "createdAt": "2026-07-07T00:00:00.000Z",
+      "updatedAt": "2026-07-07T00:00:00.000Z",
+      "version": 1
+    },
+    {
+      "id": "default-appendix",
+      "title": "Appendix Builder",
+      "trigger": "/appendix",
+      "category": "Writing",
+      "tags": ["appendix", "report", "documentation"],
+      "body": "Build a clean appendix plan for the project below.\n\nInclude:\n1. Appendix title and purpose\n2. What evidence, tables, calculations, or artifacts belong there\n3. How each appendix item supports the main argument\n4. Cross-reference wording for the main report\n5. Formatting recommendations\n6. Items that should stay in the main body instead of the appendix\n\nProject context:\n[PASTE PROJECT CONTEXT HERE]",
+      "createdAt": "2026-07-07T00:00:00.000Z",
+      "updatedAt": "2026-07-07T00:00:00.000Z",
+      "version": 1
+    }
+  ]
+}
